@@ -1,0 +1,169 @@
+/* ---------- Root Variables ---------- */
+:root {
+  --bg: #0f1115;
+  --card: #16181b;
+  --accent: #ffb74d;
+  --text: #eef6ff;
+  --muted: #9aa6b2;
+}
+
+/* ---------- Global Styles ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, Arial, Helvetica, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+/* ---------- Container ---------- */
+.container {
+  max-width: 760px;
+  margin: 28px auto;
+  padding: 18px;
+}
+
+/* ---------- Headings ---------- */
+h1 {
+  text-align: center;
+  margin: 0 0 12px;
+}
+
+/* ---------- Cards ---------- */
+.card {
+  background-color: var(--card);
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.6);
+  text-align: center;
+}
+
+/* ---------- Top Row (Scores, Level, Player Info) ---------- */
+.top-row {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.badge {
+  background-color: rgba(255, 255, 255, 0.03);
+  padding: 8px 12px;
+  border-radius: 10px;
+}
+
+/* ---------- Simon Board ---------- */
+.board {
+  display: grid;
+  grid-template-columns: 140px 140px;
+  gap: 14px;
+  justify-content: center;
+  margin: 10px auto;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  width: 140px;
+  height: 140px;
+  border-radius: 18px;
+  cursor: pointer;
+  opacity: 0.9;
+  transition: transform 0.12s, filter 0.12s;
+}
+
+.red {
+  background-color: #ff3b30;
+}
+
+.blue {
+  background-color: #007aff;
+}
+
+.green {
+  background-color: #34c759;
+}
+
+.yellow {
+  background-color: #ffcc00;
+}
+
+.btn.flash {
+  filter: brightness(1.6);
+  transform: scale(1.06);
+}
+
+/* ---------- Controls (Start, Restart, Back) ---------- */
+.controls {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 12px;
+}
+
+button {
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  background-color: var(--accent);
+  color: #07111a;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ---------- Hidden Elements ---------- */
+.hidden {
+  display: none;
+}
+
+/* ---------- Messages & Winner ---------- */
+.message {
+  margin-top: 12px;
+  text-align: center;
+  color: var(--muted);
+}
+
+.winner {
+  margin-top: 14px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #00ff99;
+  text-align: center;
+}
+
+/* ---------- Mode Selection ---------- */
+.mode-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.hint {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+/* ---------- Music Section ---------- */
+#musicSection {
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+#musicSection button {
+  margin-top: 10px;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 480px) {
+  .board {
+    grid-template-columns: 120px 120px;
+  }
+  .btn {
+    width: 120px;
+    height: 120px;
+  }
+}

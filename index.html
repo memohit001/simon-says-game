@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simon Says — Human Friendly</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- ---------- Game Title ---------- -->
+  <h1>🎮 Simon Says</h1>
+
+  
+  
+  <!-- ---------- Mode Selection ---------- -->
+  <div id="modeSelect" class="card">
+    <h2>Choose Game Mode</h2>
+    <div class="mode-buttons">
+      <button id="modeSingle">Single Player</button>
+      <button id="modeTwo">Two Player</button>
+    </div>
+    <p class="hint">Select single player to play alone, or two player to take turns.</p>
+  </div>
+
+  <!-- ---------- Game Board Section ---------- -->
+  <div id="gameArea" class="card hidden">
+
+    <!-- Top Row: Scores, Level, Player Turn -->
+    <div class="top-row">
+      <div id="player" class="badge">Player 1 Turn</div>
+      <div id="level" class="badge">Level: 1</div>
+      <div id="score" class="badge">P1: 0 | P2: 0</div>
+      <div id="high" class="badge">High Score: 0</div>
+    </div>
+
+    <!-- Simon Board Buttons -->
+    <div class="board" aria-label="Simon board">
+      <div class="btn red" data-id="0"></div>
+      <div class="btn blue" data-id="1"></div>
+      <div class="btn green" data-id="2"></div>
+      <div class="btn yellow" data-id="3"></div>
+    </div>
+
+    <!-- Game Controls -->
+    <div class="controls">
+      <button id="startBtn">Start</button>
+      <button id="restartBtn">Restart</button>
+      <button id="backBtn">Change Mode</button>
+    </div>
+
+    <!-- Messages & Winner Display -->
+    <p id="message" class="message"></p>
+    <div id="winnerBox" class="winner" aria-live="polite"></div>
+
+    <!-- Sound Effect -->
+    <audio id="sound" src="song.mp3" preload="auto"></audio>
+
+  </div>
+
+</div>
+
+<!-- ---------- Script ---------- -->
+<script src="script.js"></script>
+
+</body>
+</html>
